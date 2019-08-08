@@ -8,12 +8,12 @@
 
 ### Timers Pin Mapping
 
-Timer0 (8-bit) pins 4 & 13\
-Timer1 (16-bit) pins 11 & 12\
-Timer2 (8-bit) pins 9 & 10\
-Timer3 (16-bit) pins 2, 3 & 5\ 
-Timer4 (16-bit) pins 6, 7 & 8\
-Timer5 (16-bit) pins 44, 45 & 46\
+Timer0 (8-bit) pins 4 & 13 \
+Timer1 (16-bit) pins 11 & 12 \
+Timer2 (8-bit) pins 9 & 10 \
+Timer3 (16-bit) pins 2, 3 & 5 \ 
+Timer4 (16-bit) pins 6, 7 & 8 \
+Timer5 (16-bit) pins 44, 45 & 46 \
 
 
 ## Arduino Pro Mini (v2)
