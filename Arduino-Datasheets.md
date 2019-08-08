@@ -18,6 +18,8 @@ Timer5 (16-bit) pins 44, 45 & 46 <br/>
 
 ## Arduino Pro Mini (v2)
 
+[Arduino Pro Mini homepage](https://store.arduino.cc/arduino-pro-mini)
+
 [Sparkfun ATMega328p datasheet](https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf)
 
 
