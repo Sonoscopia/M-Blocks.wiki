@@ -27,3 +27,11 @@ Timer5 (16-bit) pins 44, 45 & 46 <br/>
 [Sparkfun ATMega328p datasheet](https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf)
 
 [Atmel 328p datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) 
+
+
+### 328 Timers Pin Mapping
+
+Timer0 (8-bit) pins 5 & 6 <br/>
+Timer1 (16-bit) pins 9 & 10 <br/>
+Timer2 (8-bit) pins 11 & 3 <br/>
+
