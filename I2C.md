@@ -1,6 +1,15 @@
-# I2C
+# I2C information
+
+[Arduino Wire library (I2C main page)](https://www.arduino.cc/en/reference/wire)
+
+
+
 
 ## I2C ports
 
 Arduino Pro Mini: A4 (SDA), A5 (SCL)
 Arduino Mega: 20 (SDA), 21 (SCL)
+
+## Master Reader/Slave Sender
+
+[see Arduino page](https://www.arduino.cc/en/Tutorial/MasterReader)
