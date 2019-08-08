@@ -6,7 +6,7 @@
 
 [ATMega2560 datasheet summary](https://cdn.sparkfun.com/datasheets/Components/General%20IC/2549S.pdf)
 
-### Timers Pin Mapping
+### 2560 Timers Pin Mapping
 
 Timer0 (8-bit) pins 4 & 13 <br/>
 Timer1 (16-bit) pins 11 & 12 <br/>
