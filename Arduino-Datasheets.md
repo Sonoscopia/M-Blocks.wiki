@@ -22,7 +22,8 @@ Timer5 (16-bit) pins 44, 45 & 46 <br/>
 
 [Arduino Pro Mini homepage](https://store.arduino.cc/arduino-pro-mini)
 
-[Sparkfun ATMega328p datasheet](https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf)
+[Arduino Pro Mini pin mapping](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/ProMini16MHzv1.pdf)
 
+[Sparkfun ATMega328p datasheet](https://www.sparkfun.com/datasheets/Components/SMD/ATMega328.pdf)
 
 [Atmel 328p datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf) 
