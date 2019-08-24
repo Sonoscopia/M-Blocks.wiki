@@ -4,6 +4,7 @@
 
 [I2C Tutorial by Sparkfun](https://learn.sparkfun.com/tutorials/i2c/all)
 
+[I2C Primer](https://www.i2c-bus.org/)
 
 
 ## I2C ports
