@@ -1,0 +1,1 @@
+[AVR Freaks - Bit Manipulation 101](https://www.avrfreaks.net/forum/tut-c-bit-manipulation-aka-programming-101?page=all)
