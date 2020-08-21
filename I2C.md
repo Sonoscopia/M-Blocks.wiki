@@ -6,6 +6,9 @@
 
 [I2C Primer](https://www.i2c-bus.org/)
 
+[I2C Crashcourse "What could go wrong?"](https://hackaday.com/2016/07/19/what-could-go-wrong-i2c-edition/)
+
+[An Introduction to I2C over long wires](https://hackaday.com/2017/02/08/taking-the-leap-off-board-an-introduction-to-i2c-over-long-wires/)
 
 ## I2C ports
 
